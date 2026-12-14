@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b2a4a"/>
+      <stop offset="1" stop-color="#3b5a8c"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe08a"/>
+      <stop offset="1" stop-color="#f59e2b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#sky)"/>
+  <g fill="#ffffff" opacity="0.55">
+    <circle cx="90" cy="60" r="2"/><circle cx="220" cy="40" r="1.5"/><circle cx="340" cy="85" r="2"/>
+    <circle cx="860" cy="50" r="1.5"/><circle cx="980" cy="90" r="2"/><circle cx="1110" cy="45" r="1.5"/>
+  </g>
+  <!-- rolling hills -->
+  <path d="M0 250 Q150 200 300 240 T600 235 T900 230 T1200 240 V300 H0 Z" fill="#2f7d4f"/>
+  <path d="M0 270 Q200 235 400 265 T800 262 T1200 268 V300 H0 Z" fill="#3fa364"/>
+  <!-- floating platforms -->
+  <rect x="120" y="170" width="140" height="14" rx="7" fill="#8b5a2b"/>
+  <rect x="120" y="164" width="140" height="8" rx="4" fill="#5cc27a"/>
+  <rect x="940" y="150" width="150" height="14" rx="7" fill="#8b5a2b"/>
+  <rect x="940" y="144" width="150" height="8" rx="4" fill="#5cc27a"/>
+  <text x="600" y="150" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="96" font-weight="800" fill="url(#title)" stroke="#3a2410" stroke-width="3"
+        paint-order="stroke">OpenStory</text>
+  <text x="600" y="200" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="26" fill="#e8eefc">An open-source v83 client for Cosmic servers</text>
+  <text x="600" y="232" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="18" fill="#c3d0ea">Windows · macOS (Apple Silicon) · PS5 (experimental)</text>
+</svg>
